@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurora One — 3D Flip Cards</title>
+  <meta name="description" content="CSS 3D clickable flip cards promoting the Aurora One wireless headphones." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Aurora One</h1>
+    <p class="site-tagline">Wireless headphones with adaptive noise cancelling &amp; 48‑hour battery</p>
+  </header>
+
+  <main class="grid" id="grid" aria-live="polite">
+    <!-- Card 1 -->
+    <article class="card" data-sku="AUR-01-Black">
+      <div class="card__inner" tabindex="0" aria-label="Aurora One — Midnight Black">
+        <div class="card__face card__face--front">
+          <div class="media media--black" aria-hidden="true">
+            <!-- Simple inline SVG as a product visual -->
+            <svg viewBox="0 0 120 120" role="img" aria-label="Aurora One headphones">
+              <circle cx="60" cy="60" r="58" class="ring"></circle>
+              <path d="M20,65 a40,40 0 0,1 80,0 v25 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 v-15 a10,10 0 0,0 -10,-10 h-10 a10,10 0 0,0 -10,10 v15 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 z" class="cans"/>
+            </svg>
+          </div>
+          <h2 class="card__title">Aurora One</h2>
+          <p class="card__subtitle">Midnight Black</p>
+          <div class="price"><span class="price__value">€199</span></div>
+          <button class="flip-btn" aria-expanded="false" aria-controls="back-1">See details</button>
+        </div>
+
+        <div class="card__face card__face--back" id="back-1">
+          <ul class="features">
+            <li>Adaptive ANC with transparency</li>
+            <li>48‑hour battery, USB‑C fast charge</li>
+            <li>Hi‑Res Bluetooth with multipoint</li>
+            <li>Memory‑foam comfort</li>
+          </ul>
+          <div class="rating" aria-label="4.8 out of 5 stars">
+            <span>★★★★★</span><span class="muted"> 4.8</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="#" aria-label="Buy Aurora One Midnight Black">Buy</a>
+            <button class="flip-btn flip-btn--ghost" aria-expanded="true">Back</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="card" data-sku="AUR-01-White">
+      <div class="card__inner" tabindex="0" aria-label="Aurora One — Glacier White">
+        <div class="card__face card__face--front">
+          <div class="media media--white" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Aurora One headphones">
+              <circle cx="60" cy="60" r="58" class="ring"></circle>
+              <path d="M20,65 a40,40 0 0,1 80,0 v25 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 v-15 a10,10 0 0,0 -10,-10 h-10 a10,10 0 0,0 -10,10 v15 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 z" class="cans"/>
+            </svg>
+          </div>
+          <h2 class="card__title">Aurora One</h2>
+          <p class="card__subtitle">Glacier White</p>
+          <div class="price"><span class="price__value">€199</span></div>
+          <button class="flip-btn" aria-expanded="false" aria-controls="back-2">See details</button>
+        </div>
+
+        <div class="card__face card__face--back" id="back-2">
+          <ul class="features">
+            <li>Crystal clear calls with 6 mics</li>
+            <li>Wear‑detect auto‑pause</li>
+            <li>Low‑latency gaming mode</li>
+            <li>Fold‑flat travel case</li>
+          </ul>
+          <div class="rating" aria-label="4.7 out of 5 stars">
+            <span>★★★★★</span><span class="muted"> 4.7</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="#" aria-label="Buy Aurora One Glacier White">Buy</a>
+            <button class="flip-btn flip-btn--ghost" aria-expanded="true">Back</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="card" data-sku="AUR-01-Lavender">
+      <div class="card__inner" tabindex="0" aria-label="Aurora One — Nebula Lavender">
+        <div class="card__face card__face--front">
+          <div class="media media--lavender" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Aurora One headphones">
+              <circle cx="60" cy="60" r="58" class="ring"></circle>
+              <path d="M20,65 a40,40 0 0,1 80,0 v25 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 v-15 a10,10 0 0,0 -10,-10 h-10 a10,10 0 0,0 -10,10 v15 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 z" class="cans"/>
+            </svg>
+          </div>
+          <h2 class="card__title">Aurora One</h2>
+          <p class="card__subtitle">Nebula Lavender</p>
+          <div class="price"><span class="price__value">€219</span></div>
+          <button class="flip-btn" aria-expanded="false" aria-controls="back-3">See details</button>
+        </div>
+
+        <div class="card__face card__face--back" id="back-3">
+          <ul class="features">
+            <li>Limited colorway with soft‑touch finish</li>
+            <li>Spatial audio with head‑tracking</li>
+            <li>Companion app EQ presets</li>
+            <li>2‑year warranty</li>
+          </ul>
+          <div class="rating" aria-label="5 out of 5 stars">
+            <span>★★★★★</span><span class="muted"> 5.0</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="#" aria-label="Buy Aurora One Nebula Lavender">Buy</a>
+            <button class="flip-btn flip-btn--ghost" aria-expanded="true">Back</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- more cards -->
+    <article class="card" data-sku="AUR-01-Sage">
+      <div class="card__inner" tabindex="0" aria-label="Aurora One — Misty Sage">
+        <div class="card__face card__face--front">
+          <div class="media media--sage" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Aurora One headphones">
+              <circle cx="60" cy="60" r="58" class="ring"></circle>
+              <path d="M20,65 a40,40 0 0,1 80,0 v25 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 v-15 a10,10 0 0,0 -10,-10 h-10 a10,10 0 0,0 -10,10 v15 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 z" class="cans"/>
+            </svg>
+          </div>
+          <h2 class="card__title">Aurora One</h2>
+          <p class="card__subtitle">Misty Sage</p>
+          <div class="price"><span class="price__value">€209</span></div>
+          <button class="flip-btn" aria-expanded="false" aria-controls="back-4">See details</button>
+        </div>
+
+        <div class="card__face card__face--back" id="back-4">
+          <ul class="features">
+            <li>Eco‑fabric ear cushions</li>
+            <li>IPX4 splash resistance</li>
+            <li>Beamforming voice isolation</li>
+            <li>Travel‑safe auto‑lock</li>
+          </ul>
+          <div class="rating" aria-label="4.6 out of 5 stars">
+            <span>★★★★★</span><span class="muted"> 4.6</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="#" aria-label="Buy Aurora One Misty Sage">Buy</a>
+            <button class="flip-btn flip-btn--ghost" aria-expanded="true">Back</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sku="AUR-01-Sunrise">
+      <div class="card__inner" tabindex="0" aria-label="Aurora One — Sunrise Coral">
+        <div class="card__face card__face--front">
+          <div class="media media--coral" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Aurora One headphones">
+              <circle cx="60" cy="60" r="58" class="ring"></circle>
+              <path d="M20,65 a40,40 0 0,1 80,0 v25 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 v-15 a10,10 0 0,0 -10,-10 h-10 a10,10 0 0,0 -10,10 v15 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 z" class="cans"/>
+            </svg>
+          </div>
+          <h2 class="card__title">Aurora One</h2>
+          <p class="card__subtitle">Sunrise Coral</p>
+          <div class="price"><span class="price__value">€219</span></div>
+          <button class="flip-btn" aria-expanded="false" aria-controls="back-5">See details</button>
+        </div>
+
+        <div class="card__face card__face--back" id="back-5">
+          <ul class="features">
+            <li>Limited summer edition</li>
+            <li>Quick‑switch device pairing</li>
+            <li>Wind‑noise reduction</li>
+            <li>Find‑my mode</li>
+          </ul>
+          <div class="rating" aria-label="4.9 out of 5 stars">
+            <span>★★★★★</span><span class="muted"> 4.9</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="#" aria-label="Buy Aurora One Sunrise Coral">Buy</a>
+            <button class="flip-btn flip-btn--ghost" aria-expanded="true">Back</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-sku="AUR-01-Sky">
+      <div class="card__inner" tabindex="0" aria-label="Aurora One — Sky Blue">
+        <div class="card__face card__face--front">
+          <div class="media media--sky" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Aurora One headphones">
+              <circle cx="60" cy="60" r="58" class="ring"></circle>
+              <path d="M20,65 a40,40 0 0,1 80,0 v25 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 v-15 a10,10 0 0,0 -10,-10 h-10 a10,10 0 0,0 -10,10 v15 a10,10 0 0,1 -10,10 h-5 a10,10 0 0,1 -10,-10 z" class="cans"/>
+            </svg>
+          </div>
+          <h2 class="card__title">Aurora One</h2>
+          <p class="card__subtitle">Sky Blue</p>
+          <div class="price"><span class="price__value">€209</span></div>
+          <button class="flip-btn" aria-expanded="false" aria-controls="back-6">See details</button>
+        </div>
+
+        <div class="card__face card__face--back" id="back-6">
+          <ul class="features">
+            <li>Breathable knit headband</li>
+            <li>Adaptive EQ with BassBoost</li>
+            <li>USB‑C audio support</li>
+            <li>Multi‑language voice assist</li>
+          </ul>
+          <div class="rating" aria-label="4.7 out of 5 stars">
+            <span>★★★★★</span><span class="muted"> 4.7</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="#" aria-label="Buy Aurora One Sky Blue">Buy</a>
+            <button class="flip-btn flip-btn--ghost" aria-expanded="true">Back</button>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <small>Demo for Lime‑Light TechLead Internship — CSS 3D Clickable Flip Cards</small>
+    <button id="unflipAll" class="btn btn--tiny" aria-label="Close all cards">Close all</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
